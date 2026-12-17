@@ -132,17 +132,19 @@ https://github.com/Latment050920/Waystone-Releases/releases/latest
 <details>
 <summary><strong>运行环境与版本兼容性</strong></summary>
 
-| 客户端 | 4.2.0 运行条件 |
+| 客户端 | 4.2.1 运行条件 |
 | --- | --- |
 | 两端通用 | 64 位 Windows、.NET Framework 4.8 和 [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) |
 | 官网版 | 另需按默认路径安装 [Node.js 24 x64](https://nodejs.org/en/download/) 和 [.NET 10 x64 运行时](https://dotnet.microsoft.com/download/dotnet/10.0) |
 | Steam 版 | 本地工具无需额外安装 Node.js。编辑资源需要默认路径的 Node.js 24 x64，并通过游戏版本核验。无需单独下载 `Content.ggpk` |
 
-4.2.0 已核验的 Steam Build 为 `27404403` 和 `27434897`。后续版本请以[发行说明](https://github.com/Latment050920/Waystone-Releases/releases)和程序核验结果为准。游戏正在更新、索引未知或提示暂停写入时，请保留现有文件和恢复记录。
+4.2.1 支持官网版 `1.0.0c` 和 Steam Build `27404403`、`27434897`、`27464856`。Steam 从 `27434897` 更新到 `27464856` 后，重启界石，核验通过即可继续使用原搭配和备份。后续版本请以[发行说明](https://github.com/Latment050920/Waystone-Releases/releases)和程序核验结果为准。游戏正在更新、索引未知或提示暂停写入时，请保留现有文件和恢复记录。
 
 </details>
 
 **更新界石**　默认每天首次启动时检查更新，确认后才升级。也可以打开「偏好设置 → 界石更新 → 检查更新」，或先看[各版本更新日志](https://github.com/Latment050920/Waystone-Releases/releases)。自动更新会校验签名清单和安装包摘要。
+
+**官网版已更新到 1.0.0c**　如果界石提示旧记录或图库不匹配，请退出游戏和更新器，升级界石后打开「文件与恢复 → 同步游戏版本」。核对后点「确认同步」，界石会归档已核验的旧索引、补丁记录和外置包，并重建本机图库。同步不会写入 `Content.ggpk`。完成后重新打开界石，选好搭配并核验后再应用。
 
 **更新游戏或卸载界石前**　如果应用过资源修改，先退出游戏和更新器，打开「文件与恢复」，按当前客户端选择「一键还原」或还原全部 Steam 资源，核对清单后再确认。还原完成前请保留程序目录和备份，切勿用旧索引覆盖新版游戏。
 
